@@ -4,6 +4,7 @@ const tipos = {
   ia: { texto: 'Generado con IA', icono: 'Sparkles' },
   ejemplo: { texto: 'Ejemplo', icono: 'Info' },
   pendiente: { texto: 'Pendiente de validar', icono: 'TriangleAlert' },
+  validado: { texto: 'Validado', icono: 'BadgeCheck' },
   propuesta: { texto: 'Propuesta', icono: 'Presentation' },
   futuro: { texto: 'Futura mejora · no operativa', icono: 'CalendarRange' },
 };

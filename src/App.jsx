@@ -194,7 +194,7 @@ export default function App() {
             <article className="tarjeta tarjeta--historias">
               <h3><Icono nombre="BookOpen" /> {C.sindiCato.historias.titulo}</h3>
               <p>{C.sindiCato.historias.texto}</p>
-              <p className="nota"><Etiqueta tipo="pendiente" /> {C.sindiCato.historias.nota}</p>
+              <Reproductor medio={C.sindiCato.historias.video} />
             </article>
           </div>
         </Seccion>
@@ -218,14 +218,18 @@ export default function App() {
                 </div>
                 <div className="ficha__texto">
                   <div className="ficha__etiquetas">
-                    {(c.ia || c.video?.ia) && !c.video && <Etiqueta tipo="ia" />}
+                    {c.ia && !c.video && <Etiqueta tipo="ia" />}
                     {c.ejemplo && <Etiqueta tipo="ejemplo" />}
                     {c.pendiente && <Etiqueta tipo="pendiente" />}
+                    {c.validado && <Etiqueta tipo="validado" />}
                   </div>
+                  {c.categoria && <p className="ficha__categoria">{c.categoria}</p>}
                   <h3><Icono nombre={c.icono} size={22} /> {c.titulo}</h3>
                   <p>{c.descripcion}</p>
+                  {c.puntos && <ul className="ficha__puntos">{c.puntos.map((x) => <li key={x}>{x}</li>)}</ul>}
                   {c.pendiente && <p className="nota">{c.pendiente}</p>}
                   {c.aviso && <p className="nota">{c.aviso}</p>}
+                  {c.validado && <p className="nota">{c.validado}</p>}
                 </div>
               </article>
             ))}
@@ -242,6 +246,27 @@ export default function App() {
               </li>
             ))}
           </ul>
+          <div className="formacion revelar">
+            <div className="formacion__texto">
+              <h3 className="subtitulo formacion__titulo"><Icono nombre="GraduationCap" size={26} /> {C.actividad.formacion.titulo}</h3>
+              <p>{C.actividad.formacion.intro}</p>
+              <ul className="lista-check">
+                {C.actividad.formacion.puntos.map((x) => <li key={x}><Icono nombre="CircleCheck" size={20} /> {x}</li>)}
+              </ul>
+              <h4 className="formacion__h">Talleres formativos de enero</h4>
+              <ul className="talleres">
+                {C.actividad.formacion.talleres.map((t) => (
+                  <li key={t.titulo}><strong>{t.titulo}</strong><span><Icono nombre="CalendarDays" size={16} /> {t.fecha}</span></li>
+                ))}
+              </ul>
+              <p className="nota"><Icono nombre="Info" size={16} /> {C.actividad.formacion.fuente}</p>
+            </div>
+            <figure className="formacion__cartel">
+              <img src={img(C.actividad.formacion.imagen)} alt={C.actividad.formacion.imagenAlt} width="600" height="1066" loading="lazy" />
+              <figcaption><Etiqueta tipo="ia" /></figcaption>
+            </figure>
+            <Reproductor medio={C.actividad.formacion.video} />
+          </div>
           <p className="nota"><Icono nombre="Image" size={16} /> {C.actividad.nota}</p>
         </Seccion>
 
@@ -363,7 +388,7 @@ export default function App() {
               <h2>{C.recursoMusical.titulo}</h2>
               <p>{C.recursoMusical.descripcion}</p>
               <Reproductor tipo="audio" medio={{ id: 'mil-voces', titulo: C.recursoMusical.titulo, src: C.recursoMusical.src, ia: true }} />
-              <p className="nota"><Etiqueta tipo="pendiente" /> {C.recursoMusical.nota}</p>
+              <p className="nota"><Etiqueta tipo="validado" /> {C.recursoMusical.nota} {C.recursoMusical.validado}</p>
             </div>
           </div>
         </section>

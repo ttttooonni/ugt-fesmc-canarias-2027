@@ -68,8 +68,8 @@ Si se cambia el nombre del repositorio, hay que actualizar `base` en `vite.confi
 | C | Canales digitales | Instagram, Facebook y TikTok |
 | D | Cinco líneas editoriales | Icono, descripción, ejemplos orientativos y formatos recomendados |
 | E | Sindi y Cato | Presentación, galería, vídeos, situaciones laborales, preguntas frecuentes e «Historias de tus derechos» |
-| F | Campañas y comunicación | 8 fichas con imagen o espacio para vídeo |
-| G | Actividad sindical | Reuniones, asambleas, jornadas, visitas, formación, testimonios y participación territorial |
+| F | Campañas y comunicación | 9 fichas: 7 con imagen o vídeo y 2 con espacio para vídeo (UGT en acción y Reportajes territoriales) |
+| G | Actividad sindical | Reuniones, asambleas, jornadas, visitas, formación (con los talleres de enero), testimonios y participación territorial |
 | H | Planificación editorial | Calendario semanal (martes, jueves y sábado) y avisos urgentes |
 | I | Rigor y seguridad | Circuito de 6 pasos y garantías |
 | J | Implantación 2027 | Piloto de 3 meses y evolución posterior, **como propuesta sujeta a aprobación** |
@@ -100,6 +100,13 @@ Funcionalidades: navegación fija con sección activa, menú móvil (cierre con 
 | `public/videos/sindi-y-cato-realidad-laboral.mp4` | PPTX, diap. 7 (media5) | C2PA Grok Imagine · IA. 4,81 MB |
 | `public/videos/ugt-gran-canaria-tu-sindicato-cerca.mp4` | PPTX, diap. 11 (media3) | C2PA Grok Imagine · IA; presentadora sintética. 1,88 MB |
 | `public/videos/la-realidad-laboral-recreacion.mp4` | PPTX, diap. 18 (media8) | C2PA Google · IA. 1,03 MB |
+| `public/videos/servatur-altamar-campana.mp4` | PPTX, diap. 9 (media2) | C2PA TikTok · IA. 3,01 MB. Validado 13/12/2026 |
+| `public/videos/santa-catalina-servicios-campana.mp4` | PPTX, diap. 10 (media12) | C2PA TikTok · IA. 2,23 MB. Validado 13/12/2026 |
+| `public/videos/acuerdo-limpieza-cecapyme.mp4` | PPTX, diap. 13 (media10; portada image6) | C2PA TikTok · IA. 1,37 MB. Validado 13/12/2026 |
+| `public/videos/movilizacion-29n-las-palmas.mp4` | PPTX, diap. 16 (media6) | Coincide con un vídeo generado con IA (ZIP del 9/12/2026). 2,88 MB. Validado 13/12/2026 |
+| `public/videos/taller-formativo-enero.mp4` | PPTX, diap. 17 (media7) | C2PA Grok Imagine · IA. 3,16 MB. Validado 13/12/2026 |
+| `public/videos/historias-de-tus-derechos.mp4` | PPTX, diap. 8 (media13) | Sin metadatos de procedencia; etiquetado como IA. 4,14 MB. Validado 13/12/2026 |
+| `src/assets/images/talleres-enero-cartel.webp` | PPTX, image4 | Cartel de los talleres, sin modificar |
 | `public/posters/*.webp` | Fotograma de cada vídeo | — |
 | `src/assets/images/sindi-y-cato-hero.webp` | PPTX, image10 | Ilustración IA de Sindi y Cato |
 | `src/assets/images/sindi-y-cato-elecciones-ejemplo.webp` | PPTX, image3 | Cartel IA, marcado como ejemplo |
@@ -109,18 +116,31 @@ Funcionalidades: navegación fija con sección activa, menú móvil (cierre con 
 
 El detalle diapositiva por diapositiva y el material descartado están en [`docs/INVENTARIO-PPTX.md`](docs/INVENTARIO-PPTX.md).
 
-## Pendiente de validación humana
+## Validaciones y pendientes
 
-- **Fotografías y vídeos de actividad real**: la web no publica ninguna fotografía de personas reales. Para «UGT en acción», «Actividad sindical», movilizaciones y reportajes hacen falta grabaciones reales con autorización de imagen.
-- **Vídeos de la presentación no publicados**: media6 (29N) y media13 («Historias de tus derechos») no declaran su procedencia; confirmar origen y permisos. Las recreaciones con IA de reporteras, testimonios y asambleas (media4, media9, media11) no se publican como actividad real.
-- **Campañas**: Servatur Altamar (autorización de imagen y logotipos, datos de la candidatura), UGT Santa Catalina Servicios (fecha, ámbito, entidad y vigencia) y convenio de limpieza con CECAPYME 2027–2030 (verificar en fuente oficial).
-- **Talleres de formación** (IA y excedencias, enero de 2027): confirmar antes de publicar la pieza.
-- **Presentadora generada con IA** en «Tu sindicato, cerca de ti»: confirmar su uso para una oficina real y la vigencia de los servicios.
-- **Canción «Mil Voces, Un Corazón»**: confirmar las condiciones de uso del plan de Suno.
-- **Logotipos**: confirmación de la Oficina de la Marca para su uso en esta web; versión en negativo de FeSMC Canarias y originales vectoriales, si existen.
-- **Redes sociales**: facilitar las URL oficiales para `src/config/redes.js`.
-- **Contenido jurídico**: las piezas de Sindi y Cato con referencias legales (p. ej. la sentencia del TSJ de Canarias del repositorio anterior) **no se incluyen**; cualquier referencia jurídica debe contrastarse antes de publicarse.
+### Validado por el responsable de comunicación (13/12/2026)
+
+Toni, responsable de comunicación, indicó «Todo ok» el 13/12/2026 sobre los puntos siguientes. Es una confirmación del responsable: **el repositorio no incluye documentación externa que la respalde**.
+
+- Origen y permisos de imagen de media6 (29N) y media13 («Historias de tus derechos»).
+- Autorización de imagen y logotipos de Servatur Altamar (media2).
+- Fecha, ámbito y vigencia de la campaña de Santa Catalina (media12), usando solo lo que dice la diapositiva.
+- Convenio de limpieza con CECAPYME 2027–2030 (media10 e image6), con la redacción de la diapositiva.
+- Talleres de enero (media7 e image4), con las fechas del cartel.
+- Presentadora generada con IA para la oficina de UGT Gran Canaria.
+- Condiciones de uso del plan de Suno para «Mil Voces, Un Corazón».
+- Uso de los logotipos por la Oficina de la Marca.
+
+Observaciones sobre este material (media6 coincide con un vídeo generado con IA, media2 muestra una lista de apellidos y una fecha pasada, el cartel de los talleres lleva el rótulo «Estatal», etc.) en [`docs/INVENTARIO-PPTX.md`](docs/INVENTARIO-PPTX.md#3-validaciones-del-13122026-y-material-que-sigue-sin-usarse).
+
+### Sigue pendiente
+
+- **Redes sociales**: facilitar las URL oficiales para `src/config/redes.js` (siguen vacías).
+- **Contenido jurídico**: no se incluye ninguna referencia a la sentencia del TSJ (la cifra de 7.500 € frente a 7.501 € no está resuelta); cualquier referencia jurídica debe contrastarse antes de publicarse.
+- **Vídeos no publicados**: media4, media9 y media11 (recreaciones con IA de reporteras, testimonios y asambleas; media4 anuncia una huelga en una fecha ya pasada) y `ugt_inicio.mp3` (nombra a una persona).
+- **Actividad real**: «UGT en acción» y «Reportajes territoriales» siguen con espacio para vídeo; hacen falta grabaciones reales con autorización de imagen. La web no publica fotografías de personas reales.
 - **Indicadores**: incorporar datos reales cuando exista una línea base por canal.
+- **Originales vectoriales** de los logotipos y versión en negativo de FeSMC Canarias, si existen.
 
 ## Futuras mejoras (no operativas)
 
