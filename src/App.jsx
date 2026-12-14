@@ -267,6 +267,18 @@ export default function App() {
             </figure>
             <Reproductor medio={C.actividad.formacion.video} />
           </div>
+          <div className="voces revelar">
+            <div className="voces__texto">
+              <p className="ficha__categoria">{C.actividad.voces.categoria}</p>
+              <h3 className="subtitulo voces__titulo">{C.actividad.voces.titulo}</h3>
+              <p>{C.actividad.voces.intro}</p>
+              <div className="ficha__etiquetas"><Etiqueta tipo="ejemplo" /></div>
+              <ul className="lista-check">
+                {C.actividad.voces.puntos.map((x) => <li key={x}><Icono nombre="CircleCheck" size={20} /> {x}</li>)}
+              </ul>
+            </div>
+            <Reproductor medio={C.actividad.voces.video} />
+          </div>
           <p className="nota"><Icono nombre="Image" size={16} /> {C.actividad.nota}</p>
         </Seccion>
 
@@ -389,6 +401,10 @@ export default function App() {
               <p>{C.recursoMusical.descripcion}</p>
               <Reproductor tipo="audio" medio={{ id: 'mil-voces', titulo: C.recursoMusical.titulo, src: C.recursoMusical.src, ia: true }} />
               <p className="nota"><Etiqueta tipo="validado" /> {C.recursoMusical.nota} {C.recursoMusical.validado}</p>
+              <h3 className="sonora__segundo">{C.audioInicio.titulo}</h3>
+              <p>{C.audioInicio.descripcion}</p>
+              <Reproductor tipo="audio" medio={{ id: 'una-voz-ocho-islas', titulo: C.audioInicio.titulo, src: C.audioInicio.src, ia: true }} />
+              <p className="nota"><Etiqueta tipo="ejemplo" /> {C.audioInicio.nota}</p>
             </div>
           </div>
         </section>

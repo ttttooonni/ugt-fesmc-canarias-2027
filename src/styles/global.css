@@ -327,3 +327,10 @@ p { margin: 0 0 1em; }
 .formacion__cartel figcaption { margin-top: 0.5rem; display: flex; justify-content: center; }
 @media (min-width: 900px) { .formacion { grid-template-columns: 1.2fr 0.8fr; } .formacion > .reproductor { grid-column: 1 / -1; max-width: 420px; justify-self: center; } }
 @media (min-width: 1200px) { .formacion { grid-template-columns: 1.1fr 0.7fr 0.7fr; align-items: start; } .formacion > .reproductor { grid-column: auto; max-width: none; } }
+
+/* Voces desde el encuentro */
+.voces { display: grid; gap: 1.5rem; margin-top: 2.5rem; padding: 1.5rem; background: #fff; border: 1px solid var(--borde); border-radius: var(--radio); align-items: start; }
+.voces__titulo { margin-top: 0; }
+.voces .reproductor { max-width: 380px; width: 100%; justify-self: center; }
+.sonora__segundo { margin-top: 1.75rem; font-size: 1.3rem; }
+@media (min-width: 900px) { .voces { grid-template-columns: 1.2fr 0.8fr; } }
