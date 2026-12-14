@@ -98,7 +98,7 @@ export const sindiCato = {
   historias: {
     titulo: 'Historias de tus derechos',
     texto: 'Los derechos también tienen historias. Narrativa audiovisual para despertar interés, situaciones laborales y reflexión sobre los derechos, con contenido adaptable a distintas actividades y sectores.',
-    nota: 'La pieza audiovisual de la presentación para este formato queda pendiente de confirmar su procedencia y permisos antes de publicarse.',
+    video: { id: 'historias-derechos-video', titulo: 'Historias de tus derechos', src: 'videos/historias-de-tus-derechos.mp4', poster: 'posters/historias-de-tus-derechos.webp', ia: true, orientacion: 'vertical' },
   },
   faq: [
     { p: '¿Quiénes son Sindi y Cato?', r: 'Son personajes ficticios de divulgación de UGT. Explican situaciones laborales cotidianas con un lenguaje cercano.' },
@@ -116,12 +116,39 @@ export const videosSindi = [
 
 export const campanas = [
   { id: 'elecciones', icono: 'Vote', titulo: 'Campañas de elecciones sindicales', descripcion: 'Piezas para animar a participar y dar a conocer las candidaturas de UGT.', imagen: 'sindi-y-cato-elecciones-ejemplo', imagenAlt: 'Cartel ilustrado de Sindi y Cato con el texto «Últimas Elecciones Sindicales»', ia: true, ejemplo: true },
-  { id: 'centros', icono: 'Building2', titulo: 'Campañas de centros de trabajo', descripcion: 'Una campaña en un centro de trabajo que se convierte en comunicación: identidad, presentación del equipo e invitación a participar.', pendiente: 'El material de la presentación (campaña en un hotel) queda fuera hasta confirmar autorización de imagen, datos y vigencia.', ejemplo: true },
+  {
+    id: 'servatur', icono: 'Building2', categoria: 'Campañas de centros de trabajo',
+    titulo: 'Servatur Altamar: una campaña que se convierte en comunicación',
+    descripcion: 'Ejemplo de aplicación de la estrategia en un centro de trabajo. Un equipo de compañeras y compañeros que te representa: la pieza audiovisual da visibilidad a la candidatura y acerca sus integrantes a la plantilla. El mensaje se apoya en la cercanía, la identificación del equipo y la participación.',
+    puntos: ['Identidad y presencia sindical', 'Presentación del equipo', 'Invitación a participar'],
+    ejemplo: true,
+    video: { id: 'servatur-video', titulo: 'Servatur Altamar · campaña de centro de trabajo', src: 'videos/servatur-altamar-campana.mp4', poster: 'posters/servatur-altamar-campana.webp', ia: true, orientacion: 'vertical' },
+  },
+  {
+    id: 'santa-catalina', icono: 'Building2', categoria: 'Campañas de centros de trabajo',
+    titulo: 'Lo que se consigue, se defiende',
+    descripcion: 'Pieza de campaña de UGT Santa Catalina Servicios.',
+    puntos: ['Visibilización de reivindicaciones y logros colectivos', 'Formato breve para difusión en redes sociales'],
+    video: { id: 'santa-catalina-video', titulo: 'UGT Santa Catalina Servicios · Lo que se consigue, se defiende', src: 'videos/santa-catalina-servicios-campana.mp4', poster: 'posters/santa-catalina-servicios-campana.webp', ia: true, orientacion: 'vertical' },
+  },
   { id: 'accion', icono: 'Users', titulo: 'UGT en acción', descripcion: 'Contamos lo que hacemos: reuniones, asambleas, jornadas, visitas y testimonios en reportajes breves.', pendiente: 'Las piezas de la presentación son recreaciones con IA de personas y actos; no se publican como actividad real. Se incorporarán grabaciones reales con autorización de imagen.' },
-  { id: 'acuerdos', icono: 'Handshake', titulo: 'Acuerdos colectivos', descripcion: 'Dar visibilidad a los acuerdos y avances colectivos con información contrastada.', pendiente: 'La pieza sobre un convenio de limpieza no se publica hasta verificar el acuerdo, su ámbito, su vigencia y su contenido en fuente oficial.' },
-  { id: 'servicios', icono: 'MapPin', titulo: 'Servicios y atención sindical', descripcion: 'Tu sindicato, cerca de ti: asesoramiento laboral y sindical, información sobre convenios y condiciones, defensa de derechos y atención.', video: { id: 'servicios-video', titulo: 'UGT Gran Canaria · Tu sindicato, cerca de ti', src: 'videos/ugt-gran-canaria-tu-sindicato-cerca.mp4', poster: 'posters/ugt-gran-canaria-tu-sindicato-cerca.webp', ia: true, orientacion: 'vertical' }, aviso: 'La presentadora es una persona generada con IA. Pendiente de validar su uso para una oficina real y la vigencia de los servicios.', ejemplo: true },
+  {
+    id: 'acuerdos', icono: 'Handshake', categoria: 'Acuerdos colectivos',
+    titulo: 'Acuerdo en el sector de limpieza',
+    descripcion: 'La comunicación sindical también da visibilidad a los acuerdos y avances colectivos. Convenio de limpieza de edificios y locales.',
+    puntos: ['Firma de un acuerdo entre UGT FeSMC Canarias y CECAPYME', 'Ámbito indicado en la pieza: provincia de Las Palmas', 'Periodo que aparece en el material: 2027–2030'],
+    video: { id: 'acuerdo-limpieza-video', titulo: 'Acuerdo colectivo · convenio de limpieza de edificios y locales', src: 'videos/acuerdo-limpieza-cecapyme.mp4', poster: 'posters/acuerdo-limpieza-cecapyme.webp', ia: true, orientacion: 'vertical' },
+  },
+  { id: 'servicios', icono: 'MapPin', categoria: 'Servicios y atención sindical', titulo: 'Tu sindicato, cerca de ti', descripcion: 'UGT Gran Canaria: asesoramiento laboral y sindical, información sobre convenios, salarios y condiciones laborales, defensa de los derechos, atención y apoyo a las personas trabajadoras.', video: { id: 'servicios-video', titulo: 'UGT Gran Canaria · Tu sindicato, cerca de ti', src: 'videos/ugt-gran-canaria-tu-sindicato-cerca.mp4', poster: 'posters/ugt-gran-canaria-tu-sindicato-cerca.webp', ia: true, orientacion: 'vertical' }, aviso: 'La presentadora es una persona generada con IA.', validado: 'Su uso para la oficina de UGT Gran Canaria está validado por el responsable de comunicación (13/12/2026).', ejemplo: true },
   { id: 'territorial', icono: 'Map', titulo: 'Reportajes territoriales', descripcion: 'La presencia sindical también se cuenta desde la calle y los espacios de nuestras islas.', pendiente: 'El reportaje de calle de la presentación muestra una reportera generada con IA; queda pendiente de revisión editorial y permisos.' },
-  { id: 'movilizaciones', icono: 'Flag', titulo: 'Movilizaciones', descripcion: 'Mostrar la movilización, sus reivindicaciones y la participación de las personas trabajadoras.', pendiente: 'La pieza de la presentación no indica su procedencia y muestra personas reconocibles; queda pendiente de confirmar origen y permisos.' },
+  {
+    id: 'movilizaciones', icono: 'Flag', categoria: 'Movilizaciones',
+    titulo: '29N · Las Palmas: movilización y huelga general',
+    descripcion: 'Una pieza para mostrar la movilización, sus reivindicaciones y la participación de las personas trabajadoras.',
+    puntos: ['Presencia de UGT en la movilización', 'Reivindicaciones y participación de las personas trabajadoras', 'Información desde el lugar de los acontecimientos'],
+    video: { id: 'movilizacion-29n-video', titulo: '29N · Las Palmas: movilización y huelga general', src: 'videos/movilizacion-29n-las-palmas.mp4', poster: 'posters/movilizacion-29n-las-palmas.webp', ia: true, orientacion: 'vertical' },
+    aviso: 'Recreación generada con IA: no es una grabación real de la manifestación.',
+  },
   { id: 'historias', icono: 'BookOpen', titulo: 'Historias de derechos laborales', descripcion: 'Una recreación audiovisual para acercar las consultas laborales al día a día: dudas, documentación, condiciones y convenio aplicable.', video: { id: 'historias-video', titulo: 'La realidad laboral · recreación', src: 'videos/la-realidad-laboral-recreacion.mp4', poster: 'posters/la-realidad-laboral-recreacion.webp', ia: true, orientacion: 'vertical' }, ejemplo: true },
 ];
 
@@ -136,6 +163,19 @@ export const actividad = {
     { icono: 'Mic', titulo: 'Testimonios' },
     { icono: 'MapPin', titulo: 'Participación territorial' },
   ],
+  formacion: {
+    titulo: 'Delegados y delegadas que se forman para defender mejor',
+    intro: 'Formación continua para reforzar la representación y la acción sindical. Mostrar que los representantes de FeSMC también se preparan y actualizan sus conocimientos.',
+    puntos: ['Formación en herramientas digitales e inteligencia artificial', 'Recursos para mejorar la comunicación sindical', 'Información sobre excedencias', 'Aprendizaje continuo al servicio de las personas trabajadoras'],
+    talleres: [
+      { titulo: 'Taller formativo · IA como herramienta de comunicación sindical', fecha: 'Jueves 14 de enero de 2027 · de 9:00 h a 14:00 h · on line' },
+      { titulo: 'Taller formativo · Excedencias', fecha: 'Miércoles 20 de enero de 2027 · de 9:00 h a 14:00 h · on line' },
+    ],
+    fuente: 'Fechas y horarios tal como figuran en el cartel de la presentación.',
+    imagen: 'talleres-enero-cartel',
+    imagenAlt: 'Cartel de dos talleres formativos online: IA como herramienta de comunicación sindical (jueves 14 de enero de 2027) y Excedencias (miércoles 20 de enero de 2027), de 9:00 h a 14:00 h',
+    video: { id: 'taller-video', titulo: 'Talleres formativos de enero · Tu tiempo, tus derechos', src: 'videos/taller-formativo-enero.mp4', poster: 'posters/taller-formativo-enero.webp', ia: true, orientacion: 'vertical' },
+  },
   nota: 'Esta sección mostrará fotografías y vídeos reales de actividad sindical cuando se disponga de la autorización de imagen de las personas que aparecen.',
 };
 
@@ -209,5 +249,6 @@ export const recursoMusical = {
   titulo: 'Mil Voces, Un Corazón',
   descripcion: 'Recurso musical del proyecto. No es un himno oficial.',
   src: 'audio/mil-voces-un-corazon.mp3',
-  nota: 'Canción generada con IA (Suno). Pendiente de confirmar las condiciones de uso del plan de Suno.',
+  nota: 'Canción generada con IA (Suno).',
+  validado: 'Las condiciones de uso del plan de Suno están validadas por el responsable de comunicación (13/12/2026).',
 };

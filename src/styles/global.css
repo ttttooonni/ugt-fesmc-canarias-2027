@@ -153,6 +153,7 @@ p { margin: 0 0 1em; }
 .etiqueta--ia { background: #ede7fb; color: #4b2f8f; }
 .etiqueta--ejemplo { background: #e5edf8; color: #1f4a86; }
 .etiqueta--pendiente { background: #fff3c4; color: #5c4400; }
+.etiqueta--validado { background: #dff2e8; color: #0b5132; }
 .etiqueta--propuesta { background: var(--rojo); color: #fff; }
 .etiqueta--futuro { background: var(--gris); color: var(--texto); border: 1px dashed #8a9099; }
 
@@ -305,3 +306,24 @@ p { margin: 0 0 1em; }
 /* Animación ligera de aparición */
 .revelar { transition: opacity 0.6s ease, transform 0.6s ease; }
 .revelar--oculto { opacity: 0; transform: translateY(18px); }
+
+/* Fichas con puntos y categoría */
+.ficha__categoria { text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.75rem; font-weight: 700; color: var(--rojo-oscuro) !important; margin-bottom: 0.35rem !important; }
+.ficha__puntos { margin: 0 0 0.6rem; padding-left: 1.1rem; color: var(--texto-suave); font-size: 0.95rem; }
+.tarjeta--historias .reproductor { margin-top: 1rem; color: var(--texto); }
+.tarjeta--historias .reproductor video { max-height: 460px; }
+
+/* Formación */
+.formacion { display: grid; gap: 1.5rem; margin-top: 2.5rem; padding: 1.5rem; background: #fff; border: 1px solid var(--borde); border-radius: var(--radio); }
+.formacion__titulo { display: flex; gap: 0.6rem; align-items: center; margin-top: 0; }
+.formacion__titulo svg { color: var(--rojo); flex: none; }
+.formacion__h { margin-top: 1.5rem; text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.85rem; color: var(--texto-suave); }
+.formacion .lista-check { font-size: 1rem; gap: 0.6rem; }
+.talleres { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.7rem; }
+.talleres li { display: grid; gap: 0.2rem; padding: 0.9rem 1rem; border-left: 5px solid var(--rojo); background: var(--gris); border-radius: 12px; }
+.talleres span { display: inline-flex; gap: 0.4rem; align-items: center; color: var(--texto-suave); font-size: 0.95rem; }
+.formacion__cartel { margin: 0; }
+.formacion__cartel img { border-radius: 14px; width: 100%; max-width: 420px; margin-inline: auto; box-shadow: var(--sombra); }
+.formacion__cartel figcaption { margin-top: 0.5rem; display: flex; justify-content: center; }
+@media (min-width: 900px) { .formacion { grid-template-columns: 1.2fr 0.8fr; } .formacion > .reproductor { grid-column: 1 / -1; max-width: 420px; justify-self: center; } }
+@media (min-width: 1200px) { .formacion { grid-template-columns: 1.1fr 0.7fr 0.7fr; align-items: start; } .formacion > .reproductor { grid-column: auto; max-width: none; } }
