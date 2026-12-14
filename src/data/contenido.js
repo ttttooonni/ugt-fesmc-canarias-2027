@@ -131,7 +131,14 @@ export const campanas = [
     puntos: ['Visibilización de reivindicaciones y logros colectivos', 'Formato breve para difusión en redes sociales'],
     video: { id: 'santa-catalina-video', titulo: 'UGT Santa Catalina Servicios · Lo que se consigue, se defiende', src: 'videos/santa-catalina-servicios-campana.mp4', poster: 'posters/santa-catalina-servicios-campana.webp', ia: true, orientacion: 'vertical' },
   },
-  { id: 'accion', icono: 'Users', titulo: 'UGT en acción', descripcion: 'Contamos lo que hacemos: reuniones, asambleas, jornadas, visitas y testimonios en reportajes breves.', pendiente: 'Las piezas de la presentación son recreaciones con IA de personas y actos; no se publican como actividad real. Se incorporarán grabaciones reales con autorización de imagen.' },
+  {
+    id: 'accion', icono: 'Users', categoria: 'Actividad y presencia sindical', titulo: 'UGT en acción: contamos lo que hacemos',
+    descripcion: 'Mostrar la actividad real de la organización también es comunicar.',
+    puntos: ['Reuniones y asambleas', 'Jornadas y encuentros sindicales', 'Formación y actividades', 'Visitas a centros de trabajo', 'Testimonios y participación'],
+    ejemplo: true,
+    video: { id: 'accion-video', titulo: 'UGT en acción · Así trabajamos', src: 'videos/ugt-en-accion-asamblea.mp4', poster: 'posters/ugt-en-accion-asamblea.webp', ia: true, orientacion: 'vertical' },
+    aviso: 'Ejemplo de campaña. La reportera y la asamblea son una recreación generada con IA; no es una grabación de actividad real.',
+  },
   {
     id: 'acuerdos', icono: 'Handshake', categoria: 'Acuerdos colectivos',
     titulo: 'Acuerdo en el sector de limpieza',
@@ -140,7 +147,14 @@ export const campanas = [
     video: { id: 'acuerdo-limpieza-video', titulo: 'Acuerdo colectivo · convenio de limpieza de edificios y locales', src: 'videos/acuerdo-limpieza-cecapyme.mp4', poster: 'posters/acuerdo-limpieza-cecapyme.webp', ia: true, orientacion: 'vertical' },
   },
   { id: 'servicios', icono: 'MapPin', categoria: 'Servicios y atención sindical', titulo: 'Tu sindicato, cerca de ti', descripcion: 'UGT Gran Canaria: asesoramiento laboral y sindical, información sobre convenios, salarios y condiciones laborales, defensa de los derechos, atención y apoyo a las personas trabajadoras.', video: { id: 'servicios-video', titulo: 'UGT Gran Canaria · Tu sindicato, cerca de ti', src: 'videos/ugt-gran-canaria-tu-sindicato-cerca.mp4', poster: 'posters/ugt-gran-canaria-tu-sindicato-cerca.webp', ia: true, orientacion: 'vertical' }, aviso: 'La presentadora es una persona generada con IA.', validado: 'Su uso para la oficina de UGT Gran Canaria está validado por el responsable de comunicación (13/12/2026).', ejemplo: true },
-  { id: 'territorial', icono: 'Map', titulo: 'Reportajes territoriales', descripcion: 'La presencia sindical también se cuenta desde la calle y los espacios de nuestras islas.', pendiente: 'El reportaje de calle de la presentación muestra una reportera generada con IA; queda pendiente de revisión editorial y permisos.' },
+  {
+    id: 'territorial', icono: 'Map', categoria: 'Reportaje territorial', titulo: 'UGT en acción: reportaje desde Maspalomas',
+    descripcion: 'La presencia sindical también se cuenta desde la calle y los espacios de nuestras islas.',
+    puntos: ['Presencia y comunicación en espacios públicos', 'Un formato cercano para acercar la actividad sindical', 'Identidad visual UGT en un entorno reconocible de Gran Canaria'],
+    ejemplo: true,
+    video: { id: 'territorial-video', titulo: 'Reportaje de calle · Una voz sindical más cerca', src: 'videos/reportaje-maspalomas.mp4', poster: 'posters/reportaje-maspalomas.webp', ia: true, orientacion: 'vertical' },
+    aviso: 'Pieza audiovisual vertical 9:16 · Duración: 57 segundos.',
+  },
   {
     id: 'movilizaciones', icono: 'Flag', categoria: 'Movilizaciones',
     titulo: '29N · Las Palmas: movilización y huelga general',
@@ -175,6 +189,13 @@ export const actividad = {
     imagen: 'talleres-enero-cartel',
     imagenAlt: 'Cartel de dos talleres formativos online: IA como herramienta de comunicación sindical (jueves 14 de enero de 2027) y Excedencias (miércoles 20 de enero de 2027), de 9:00 h a 14:00 h',
     video: { id: 'taller-video', titulo: 'Talleres formativos de enero · Tu tiempo, tus derechos', src: 'videos/taller-formativo-enero.mp4', poster: 'posters/taller-formativo-enero.webp', ia: true, orientacion: 'vertical' },
+  },
+  voces: {
+    categoria: 'Actividad y presencia sindical',
+    titulo: 'UGT en acción: voces desde el encuentro',
+    intro: 'Una intervención audiovisual para acercar la actividad sindical y sus protagonistas.',
+    puntos: ['Testimonio audiovisual desde un encuentro sindical', 'Presencia y participación de las personas asistentes', 'Comunicación directa de la actividad de UGT'],
+    video: { id: 'voces-video', titulo: 'UGT en acción · Actividad sindical y participación', src: 'videos/voces-desde-el-encuentro.mp4', poster: 'posters/voces-desde-el-encuentro.webp', ia: true, orientacion: 'vertical' },
   },
   nota: 'Esta sección mostrará fotografías y vídeos reales de actividad sindical cuando se disponga de la autorización de imagen de las personas que aparecen.',
 };
@@ -235,6 +256,13 @@ export const propuesta = {
   texto: 'Que el trabajo sindical se vea, se entienda y llegue a las personas trabajadoras de todas las islas.',
   acuerdos: ['Aprobar el piloto', 'Designar responsables', 'Activar referentes', 'Evaluar al cierre'],
   aviso: 'Documento de propuesta para deliberación. Los acuerdos que aquí se enumeran se proponen; no han sido adoptados.',
+};
+
+export const audioInicio = {
+  titulo: 'Una Voz, Ocho Islas',
+  descripcion: 'Pieza musical de la portada de la presentación. Recurso musical del proyecto.',
+  src: 'audio/una-voz-ocho-islas.mp3',
+  nota: 'Canción generada con IA (Suno). Incluida por decisión del responsable de comunicación (14/12/2026).',
 };
 
 export const futuro = [

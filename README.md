@@ -107,6 +107,10 @@ Funcionalidades: navegación fija con sección activa, menú móvil (cierre con 
 | `public/videos/taller-formativo-enero.mp4` | PPTX, diap. 17 (media7) | C2PA Grok Imagine · IA. 3,16 MB. Validado 13/12/2026 |
 | `public/videos/historias-de-tus-derechos.mp4` | PPTX, diap. 8 (media13) | Sin metadatos de procedencia; etiquetado como IA. 4,14 MB. Validado 13/12/2026 |
 | `src/assets/images/talleres-enero-cartel.webp` | PPTX, image4 | Cartel de los talleres, sin modificar |
+| `public/videos/ugt-en-accion-asamblea.mp4` | PPTX, diap. 12 (media4) | C2PA Grok Imagine · IA. 2,31 MB. Añadido 14/12/2026 |
+| `public/videos/voces-desde-el-encuentro.mp4` | PPTX, diap. 14 (media11) | C2PA Google · IA. 1,67 MB. Añadido 14/12/2026 |
+| `public/videos/reportaje-maspalomas.mp4` | PPTX, diap. 15 (media9) | C2PA TikTok · IA. 7,35 MB. Añadido 14/12/2026 |
+| `public/audio/una-voz-ocho-islas.mp3` | PPTX, diap. 1 (ugt_inicio.mp3) | C2PA Suno · IA. 1,03 MB. Añadido 14/12/2026 |
 | `public/posters/*.webp` | Fotograma de cada vídeo | — |
 | `src/assets/images/sindi-y-cato-hero.webp` | PPTX, image10 | Ilustración IA de Sindi y Cato |
 | `src/assets/images/sindi-y-cato-elecciones-ejemplo.webp` | PPTX, image3 | Cartel IA, marcado como ejemplo |
@@ -137,8 +141,8 @@ Observaciones sobre este material (media6 coincide con un vídeo generado con IA
 
 - **Redes sociales**: facilitar las URL oficiales para `src/config/redes.js` (siguen vacías).
 - **Contenido jurídico**: no se incluye ninguna referencia a la sentencia del TSJ (la cifra de 7.500 € frente a 7.501 € no está resuelta); cualquier referencia jurídica debe contrastarse antes de publicarse.
-- **Vídeos no publicados**: media4, media9 y media11 (recreaciones con IA de reporteras, testimonios y asambleas; media4 anuncia una huelga en una fecha ya pasada) y `ugt_inicio.mp3` (nombra a una persona).
-- **Actividad real**: «UGT en acción» y «Reportajes territoriales» siguen con espacio para vídeo; hacen falta grabaciones reales con autorización de imagen. La web no publica fotografías de personas reales.
+- **Piezas añadidas el 14/12/2026**: por decisión del responsable de comunicación se publicaron media4, media9, media11 y `ugt_inicio.mp3` como ejemplo. Siguen las observaciones de contenido (media4 anuncia una huelga el «11 de noviembre», fecha ya pasada; el audio nombra a una persona) recogidas en `docs/INVENTARIO-PPTX.md`.
+- **Actividad real**: «UGT en acción» y «Reportajes territoriales» muestran ahora recreaciones generadas con IA marcadas como ejemplo; para sustituirlas harían falta grabaciones reales con autorización de imagen. La web no publica fotografías de personas reales.
 - **Indicadores**: incorporar datos reales cuando exista una línea base por canal.
 - **Originales vectoriales** de los logotipos y versión en negativo de FeSMC Canarias, si existen.
 
